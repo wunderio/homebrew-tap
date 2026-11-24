@@ -1,8 +1,8 @@
 class SiltaCli < Formula
   desc "CI/CD deployment command abstraction, utilities and tools for Silta"
   homepage "https://github.com/wunderio/silta-cli"
-  url "https://github.com/wunderio/silta-cli/archive/refs/tags/1.13.9.tar.gz"
-  sha256 "52433b194d81ad415f7794acfab913951a2bb19bc178b33eb560f576a0f87421"
+  url "https://github.com/wunderio/silta-cli/archive/refs/tags/1.13.11.tar.gz"
+  sha256 "54c4038d5a4c7129b9aafcae14183b1a32b032186f43c43bdfb51a1d28a24f3c"
 
   depends_on "go" => :build
 
